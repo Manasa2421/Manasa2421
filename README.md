@@ -18,12 +18,12 @@ I build the data pipelines behind analytics, machine learning and LLM applicatio
 
 ## Tech stack
 
-**Languages:** Python · SQL · Java · Bash
-**Data engineering:** Apache Spark · PySpark · Kafka · Airflow · dbt · Databricks · ETL/ELT
-**Cloud & warehousing:** AWS (S3, Glue, EMR, Redshift) · Snowflake · Delta Lake
-**Databases:** PostgreSQL · MySQL · MongoDB
-**GenAI:** RAG · LangChain · embeddings · vector search · LLM evaluation · AI agents · Claude & OpenAI APIs · Ollama
-**Quality & DevOps:** Great Expectations · Pytest · Docker · Terraform · GitHub Actions · FastAPI
+- **Languages:** Python · SQL · Java · Bash
+- **Data engineering:** Apache Spark · PySpark · Kafka · Airflow · dbt · Databricks · ETL/ELT
+- **Cloud & warehousing:** AWS (S3, Glue, EMR, Redshift) · Snowflake · Delta Lake
+- **Databases:** PostgreSQL · MySQL · MongoDB
+- **GenAI:** RAG · LangChain · embeddings · vector search · LLM evaluation · AI agents · Claude & OpenAI APIs · Ollama
+- **Quality & DevOps:** Great Expectations · Pytest · Docker · Terraform · GitHub Actions · FastAPI
 
 ## Contact
 
