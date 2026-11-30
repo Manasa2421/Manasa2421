@@ -1,35 +1,31 @@
-# Hi, I'm Manasa Varala 👋
+# Hi, I'm Manasa Varala
 
-**AI Data Engineer** · Data Pipelines · LLM Applications · Austin, TX
+**AI Data Engineer** · RAG & LLM data pipelines · Austin, TX
 
-I build reliable data pipelines and the data foundations behind analytics, machine learning and LLM applications.
+I build the data pipelines behind analytics, machine learning and LLM applications: batch and streaming ingestion, data quality, and the retrieval layer behind RAG systems.
 
-- 💼 **AI Data Engineer (Contract) @ Lenovo** – RAG data pipelines, LLM evaluation and FastAPI services for an enterprise document assistant
-- 🏢 **Data Engineer @ Tech Mahindra (2020–2023)** – ETL pipelines on AWS processing ~50M records/day from 20+ source systems
-- 🎓 MS Computer Engineering, University of North Texas (2025)
+- **AI Data Engineer (Contract) @ Lenovo** – RAG data pipelines for an enterprise document assistant, plus batch and streaming pipelines processing 2.5TB+ a day
+- **Data Engineer @ Tech Mahindra (2020–2023)** – Airflow and PySpark ETL on AWS, ~50M records a day from 20+ source systems
+- **MS Computer Engineering**, University of North Texas (2025)
 
-## 🛠️ Tech Stack
+## Featured projects
 
-**Languages:** Python · SQL · Java · JavaScript · TypeScript
-**Data Engineering:** PySpark · Apache Spark · Databricks · Airflow · dbt · ETL/ELT · Data Quality
-**Data Stores:** Snowflake · Delta Lake · PostgreSQL · MySQL · MongoDB
-**AI / LLMs:** RAG · LangChain · Vector Search · LLM Evaluation · MLflow · AI Agents · Claude & OpenAI APIs
-**Backend:** FastAPI · REST APIs · Pydantic
-**Cloud & DevOps:** AWS (S3, Glue, EMR, Lambda) · Docker · GitHub Actions · Pytest
-**Frontend:** React · HTML · CSS
-
-## 🚀 Featured Projects
-
-| Project | What it does | Stack |
+| Project | What it shows | Stack |
 |---|---|---|
-| [enterprise-resume-agent](https://github.com/Manasa2421/enterprise-resume-agent) | Multi-agent LLM service with JWT auth, guardrails, Prometheus metrics and CI/CD | Python, FastAPI, Docker |
-| [retailpulse-dataops](https://github.com/Manasa2421/retailpulse-dataops) | Bronze/Silver/Gold pipeline with data quality engine, quarantine and anomaly detection | Python, Pandas, Parquet |
-| [ecommerce-data-pipeline](https://github.com/Manasa2421/ecommerce-data-pipeline) | End-to-end ETL into PostgreSQL with quality checks and Pytest | Python, SQL, PostgreSQL |
-| [job-agent](https://github.com/Manasa2421/job-agent) | AI agent with tool calling, memory and web search for job search | Python, Claude API, Streamlit |
-| [vulnops-ai](https://github.com/Manasa2421/vulnops-ai) | Vulnerability tracking REST service (in progress) | Python, FastAPI, Pytest |
+| [supportdocs-rag](https://github.com/Manasa2421/supportdocs-rag) | Local RAG assistant with measured evaluation: chunking comparison on 20 test questions, incremental ingestion ~8× faster than a full rebuild | Python, Ollama, Streamlit, embeddings |
+| [enterprise-resume-agent](https://github.com/Manasa2421/enterprise-resume-agent) | 4-agent LLM service with a fabrication guard, JWT auth, Prometheus metrics, LLM fallback and 43 tests in CI | Python, FastAPI, Docker, GitHub Actions |
+| [retailpulse-dataops](https://github.com/Manasa2421/retailpulse-dataops) | Bronze/Silver/Gold pipeline with a data quality engine, record quarantine and revenue anomaly detection | Python, Pandas, Parquet, Pytest |
 
-## 📫 Contact
+## Tech stack
+
+**Languages:** Python · SQL · Java · Bash
+**Data engineering:** Apache Spark · PySpark · Kafka · Airflow · dbt · Databricks · ETL/ELT
+**Cloud & warehousing:** AWS (S3, Glue, EMR, Redshift) · Snowflake · Delta Lake
+**Databases:** PostgreSQL · MySQL · MongoDB
+**GenAI:** RAG · LangChain · embeddings · vector search · LLM evaluation · AI agents · Claude & OpenAI APIs · Ollama
+**Quality & DevOps:** Great Expectations · Pytest · Docker · Terraform · GitHub Actions · FastAPI
+
+## Contact
 
 manasavarala24@gmail.com · [LinkedIn](https://www.linkedin.com/in/manasa-varala-633460188)
-
 
