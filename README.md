@@ -27,5 +27,4 @@ I build the data pipelines behind analytics, machine learning and LLM applicatio
 
 ## Contact
 
-manasavarala24@gmail.com · [LinkedIn](https://www.linkedin.com/in/manasa-varala-633460188)
-
+[manasavarala24@gmail.com](mailto:manasavarala24@gmail.com) · [LinkedIn](https://www.linkedin.com/in/manasavarala)
